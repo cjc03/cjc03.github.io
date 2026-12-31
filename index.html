@@ -1,61 +1,427 @@
-<!DOCTYPE html>
-<html lang="en-us">
-  <head>
-	<meta name="generator" content="Hugo 0.145.0"><script src="/livereload.js?mindelay=10&amp;v=2&amp;port=1313&amp;path=livereload" data-no-instant defer></script>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Home | A minimal Hugo website</title>
-    <link rel="stylesheet" href="/css/style.css" />
-    <link rel="stylesheet" href="/css/fonts.css" />
-    
-  </head>
-
-  <body>
-    <nav>
-    <ul class="menu">
-      
-      <li><a href="/">Home</a></li>
-      
-      <li><a href="/post/">Posts</a></li>
-      
-      <li><a href="/categories/">Categories</a></li>
-      
-      <li><a href="/tags/">Tags</a></li>
-      
-    </ul>
-    <hr/>
-    </nav>
-
-
-
-<!-- [<img src="https://simpleicons.org/icons/github.svg" style="max-width:15%;min-width:40px;float:right;" alt="Github repo" />](https://github.com/yihui/hugo-xmin) -->
-<h1 id="moonviewrs-blog">Moonviewr&rsquo;s Blog</h1>
-<p>This blog records my notes.</p>
-
-
-<ul>
-  
-  
-  
-  <li>
-    <span class="date">2025/04/01</span>
-    <a href="/post/2025/04/01/a-cheatsheet-of-git/">A Cheatsheet of Git</a>
-  </li>
-  
-</ul>
-
-<footer>
-    <link rel="stylesheet" href="//cdn.jsdelivr.net/npm/katex/dist/katex.min.css">
-<script src="//cdn.jsdelivr.net/npm/@xiee/utils/js/math-code.min.js" defer></script>
-<script src="//cdn.jsdelivr.net/npm/katex/dist/katex.min.js" defer></script>
-<script src="//cdn.jsdelivr.net/npm/katex/dist/contrib/auto-render.min.js" defer></script>
-<script src="//cdn.jsdelivr.net/npm/@xiee/utils/js/render-katex.js" defer></script>
-
-<script src="//cdn.jsdelivr.net/npm/@xiee/utils/js/center-img.min.js" defer></script>
-    
-    <hr/>
-    © Moonviewr 2018 &ndash; 2025
-    
-    </footer>
-    </body>
-  </html>
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Chu Jiacheng · Shanghai Jiao Tong University</title>
+<meta name="description" content="Chu Jiacheng, PhD Student in Statistics at Shanghai Jiao Tong University. Notes on statistics and programming.">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='64' height='64' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%23f5faf7'/%3E%3Ccircle cx='43' cy='20' r='10' fill='%23df6d43'/%3E%3Cpath fill='%23165652' d='M2 40Q22 0 45 45L57 34Q54 58 31 59Q8 57 2 40'/%3E%3C/svg%3E">
+<script>
+(function(){
+  const r=document.documentElement;
+  try {
+    if(r.lang!=='zh-CN' && localStorage.getItem('mv-language')==='zh-CN')r.lang='zh-CN';
+    if(localStorage.getItem('mv-theme')==='night')r.dataset.theme='night';
+  }catch(e){}
+})();
+</script>
+<style>
+:root {
+ --paper:#fcfcf9;--ink:#192e31;--main:#304347;--muted:#596e6e;--link:#176461;--soft:#ebf3ef;--accent:#c35a35;--line:#d9e1db;
+ --serif:"Iowan Old Style",Baskerville,"Times New Roman","Songti SC","Noto Serif CJK SC",serif;
+ --sans:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,"PingFang SC","Microsoft YaHei",sans-serif;
+ color-scheme:light;scroll-behavior:smooth;scroll-padding-top:1.5rem
+}
+:root[data-theme=night]{
+ --paper:#102426;--ink:#f4f5ed;--main:#d0e2df;--muted:#adc3bf;--link:#90d8cd;--soft:#193638;--accent:#ffa578;--line:#335050;
+ color-scheme:dark
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);font-family:var(--sans);color:var(--main);font-size:1.0625rem;line-height:1.65;-webkit-font-smoothing:antialiased}
+html:not([lang^=zh]) .zh,html[lang^=zh] .en,[hidden],[data-field]:empty{display:none!important}
+::selection{background:#a8d9cf;color:#162b2c}
+a,button{color:inherit;font:inherit;text-underline-offset:.24em;touch-action:manipulation}
+a{text-decoration:none}
+button{border:0;padding:0;background:none;cursor:pointer}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(--accent);outline-offset:5px;border-radius:3px}
+a:hover,button:hover{color:var(--link)}
+svg{display:block;flex:none}
+.icon{width:1.23em;height:1.23em;stroke:currentColor;fill:none;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.wrap{width:min(85%,1110px);margin-inline:auto}
+header,footer,.brand,nav,.contact,.contact a,.tools,.note-head,.note-label,.caption,.action,.email{display:flex;align-items:center}
+header,footer,.note-head{justify-content:space-between}
+header{min-height:98px;border-bottom:1px solid var(--line)}
+.brand{gap:11px;color:var(--ink);font:600 1.52rem/1 var(--serif);letter-spacing:-.045em}
+.brand svg{width:39px;height:auto;color:var(--link)}
+nav,.tools{gap:clamp(16px,2.5vw,35px)}
+nav{font-size:.977rem;font-weight:500;color:var(--main)}
+nav a{padding:.6rem 0;position:relative}
+nav a:hover:after,nav a.current:after{content:"";position:absolute;bottom:2px;height:2px;left:0;right:0;background:var(--link)}
+.tools{gap:16px;border-left:1px solid var(--line);padding-left:clamp(14px,2.2vw,30px)}
+.tools button{min-height:28px;min-width:28px;display:grid;place-items:center}
+#language{font-size:.938rem}
+#theme .icon{width:21px;height:21px}
+[data-theme=night] .moon,:root:not([data-theme=night]) .sun{display:none}
+.profile{position:relative;isolation:isolate;display:grid;grid-template-columns:49% 51%;align-items:center;padding:50px 0 54px;min-height:475px}
+.intro{z-index:1;padding:15px 0;min-width:0}
+h1,h2,h3,p,figure{margin:0}
+h1,h2,h3{color:var(--ink);font-family:var(--serif);font-weight:500}
+h1{font:600 1.125rem/1.55 var(--sans);margin:0 0 4px;text-wrap:balance}
+h1 span, .identity span{display:block;overflow-wrap:anywhere}
+.identity{font-size:inherit;line-height:1.55;color:var(--main)}
+.identity [data-field^=affiliation]{color:var(--link);font-weight:500}
+.about-text{max-width:425px;margin-top:20px;color:var(--muted);line-height:1.67;text-wrap:pretty}
+.about-text, .entry-info{overflow-wrap:anywhere}
+.about-text:has([data-field=bio]:empty):has([data-field=bioZh]:empty){margin:0}
+.contact{flex-wrap:wrap;column-gap:23px;row-gap:6px;margin-top:24px;font-size:1rem;color:var(--link);font-weight:500}
+.contact a{gap:8px;padding:4px 0}
+.contact a:hover span{text-decoration:underline}
+.email{position:relative;gap:3px;max-width:100%}
+.email a{min-width:0;overflow-wrap:anywhere}
+.email button{padding:6px;display:grid;place-items:center;position:relative;color:var(--muted)}
+.email button:hover{color:var(--link)}
+.email button .icon{width:16px;height:16px}
+#feedback{position:absolute;bottom:110%;left:50%;transform:translateX(-50%);background:var(--ink);color:var(--paper);font-size:.83rem;line-height:2;padding:0 10px;border-radius:5px;white-space:nowrap}
+#feedback:empty{display:none}
+.landscape{width:114%;margin-left:-6%;pointer-events:none}
+canvas{width:100%;height:auto;display:block}
+.notes{padding:37px 0 50px;border-top:1px solid var(--line)}
+.note-head{margin:0 0 25px}
+h2{font-size:clamp(1.55rem,2.25vw,1.8rem);letter-spacing:-.042em;line-height:1.2}
+.note-head a,.action{font-size:.94rem;color:var(--link);font-weight:500}
+.note-head a{display:flex;align-items:center;gap:8px}
+.note-head a:hover{text-decoration:underline}
+.note-head a .icon{width:18px;height:18px}
+.entries{display:grid;grid-template-columns:1fr 1fr;gap:clamp(26px,4vw,60px)}
+.entry{display:grid;grid-template-columns:min(28%,138px) 1fr;align-items:center;gap:clamp(16px,1.8vw,25px);text-align:left;min-width:0}
+.entry .sketch{width:100%;border-radius:6px;aspect-ratio:1.27;color:var(--link);background:var(--soft)}
+.note-label{gap:7px;font-size:.858rem;font-weight:500;color:var(--muted)}
+.note-label .icon{width:16px;height:16px}
+.entry-title{display:block;font:500 clamp(1.47rem,2vw,1.8rem)/1.2 var(--serif);letter-spacing:-.027em;color:var(--ink);margin:.25rem 0 .32rem}
+.entry:hover .entry-title,.entry[aria-expanded=true] .entry-title{text-decoration:underline;text-decoration-color:var(--link);text-decoration-thickness:1px;color:var(--link)}
+.entry-info{display:block;color:var(--muted);font-size:.9875rem;line-height:1.53;text-wrap:pretty}
+#experiment{padding:32px 0 0;margin-top:32px;border-top:1px solid var(--line);display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:6%;align-items:center}
+h3{font-size:1.8rem;letter-spacing:-.025em;line-height:1.3}
+.explain p{margin:.6rem 0;font-size:1.02rem;line-height:1.65}
+.explain .action{gap:7px;margin-top:20px}
+#density{display:block;width:100%;overflow:visible;color:var(--muted)}
+.control{display:flex;align-items:center;gap:12px;font-size:.92rem;margin:10px 8px 0}
+input[type=range]{min-width:4rem;flex:1;accent-color:var(--link);cursor:pointer}
+output{font-variant-numeric:tabular-nums;color:var(--link);min-width:2.25rem}
+#reset{display:grid;place-items:center;height:34px;width:34px}
+footer{border-top:1px solid var(--line);padding:23px 0 34px;gap:20px;font-size:.9rem;color:var(--muted)}
+footer a:hover{text-decoration:underline}
+footer .copyright{display:flex;align-items:center;gap:.3em;flex-wrap:wrap}
+html[lang^=zh] .about-text{line-height:1.88}
+html[lang^=zh] .entry-title,html[lang^=zh] h2,html[lang^=zh] h3{letter-spacing:.005em}
+html[lang^=zh] .entry-title{font-size:1.42rem}
+@media(min-width:1500px){.profile{padding:77px 0}.notes{padding:49px 0 68px}}
+@media(max-width:1080px){
+ .wrap{width:88%}.profile{min-height:420px}.contact{column-gap:16px;font-size:.959rem}.about-text{max-width:96%}.entry{grid-template-columns:min(26%,130px) 1fr}
+}
+@media(max-width:860px){
+ .entries{gap:26px;grid-template-columns:1fr}.entry{grid-template-columns:125px 1fr;gap:24px}
+ .profile{grid-template-columns:54% 46%;padding:30px 0 40px}.landscape{margin-left:-7%;width:118%}
+ .wrap{width:89%}.contact{column-gap:15px}.entry-title{font-size:1.6rem}
+ #experiment{grid-template-columns:1fr;gap:20px}#density{max-width:560px;margin:auto}
+}
+@media(max-width:700px){
+ header{min-height:76px}.brand{font-size:1.32rem;gap:7px}.brand svg{width:34px}
+ nav{font-size:.925rem;gap:16px}.tools{gap:12px;padding-left:15px}
+ .profile{position:relative;display:flex;flex-direction:column;align-items:stretch;padding:50px 0 20px}.intro{padding:0}
+ .about-text{max-width:440px;margin-top:14px;font-size:1.025rem}.contact{margin-top:17px;font-size:.98rem}
+ .landscape{width:100%;max-width:485px;margin:6px auto 0}
+ .notes{padding:28px 0 35px}.entry{grid-template-columns:106px 1fr;gap:18px}.note-head{margin-bottom:21px}
+ footer{font-size:.86rem}
+}
+@media(max-width:500px){
+ .wrap{width:88%}nav a[href="#about"]{display:none}.brand{font-size:1.24rem}.tools{gap:8px;padding-left:11px}nav{gap:12px}
+ .entry{grid-template-columns:26% 1fr;gap:15px}.entry .sketch{aspect-ratio:1}.entry-title{font-size:1.36rem}
+ .note-label{font-size:.82rem}.entry-info{font-size:.936rem}.entries{gap:24px}.note-head a{font-size:.91rem}
+ .contact{column-gap:17px}.landscape{margin-top:12px}.profile{padding-top:40px}
+ .control{gap:7px;margin:4px 0 0}footer{flex-wrap:wrap;gap:8px}
+}
+@media(max-width:355px){nav a[href="#notes"]{display:none}.contact{column-gap:12px}.entry{grid-template-columns:1fr}.entry .sketch{display:none}}
+@media(prefers-reduced-motion:reduce){:root{scroll-behavior:auto}}
+@media print{button:not(.entry),nav,.note-head a,footer a{display:none!important}.wrap{width:96%}.profile{min-height:auto}body{background:white}section{break-inside:avoid}}
+</style>
+</head>
+<body>
+<div class="wrap" id="about">
+<header>
+<a href="#about" class="brand" aria-label="Moonviewr">
+<svg viewBox="0 0 44 41" aria-hidden="true" fill="none">
+<circle cx="27.8" cy="12.3" r="8.8" fill="#e48352"/>
+<g stroke="currentColor" stroke-width="2.7" stroke-linecap="round">
+<path d="M2 24Q7 24 12 15T23 16T32 22T42 16"/>
+<path d="M3.8 29Q10 29 14.6 22Q17 18.8 20.5 23Q30 34 40.6 23"/>
+<path d="M8 33Q13 32 16.4 28.5Q17.7 27.2 20.1 29.2Q27.5 35 36 31"/>
+<path d="M15.3 36Q18 34 20 35.5T28 37"/></g></svg>
+Moonviewr</a>
+<nav aria-label="Navigation">
+<a href="#about" class="current"><span class="en">About</span><span class="zh">关于</span></a>
+<a href="#notes"><span class="en">Notes</span><span class="zh">笔记</span></a>
+<div class="tools">
+<button id="language" type="button"><span class="en" lang="zh-CN">中文</span><span class="zh" lang="en">EN</span></button>
+<button id="theme" type="button" aria-label="Dark mode" aria-pressed="false">
+<svg class="icon moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.8 14.2A9.1 9.1 0 0 1 9.8 3a9.13 9.13 0 1 0 11 11.2Z"/></svg>
+<svg class="icon sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.4 1.4m11.2 11.2L19 19M5 19l1.4-1.4M17.6 6.4 19 5"/></svg></button>
+</div></nav>
+</header>
+<main>
+<section class="profile" aria-labelledby="name">
+<div class="intro">
+<h1 id="name"><span class="en" data-field="name">Chu Jiacheng</span><span class="zh" data-field="nameZh">Chu Jiacheng</span></h1>
+<div class="identity">
+<span class="en" data-field="position">PhD Student in Statistics</span>
+<span class="en" data-field="affiliation">Shanghai Jiao Tong University</span>
+<span class="zh" data-field="affiliationZh">上海交通大学</span>
+<span class="zh" data-field="positionZh">统计学博士生</span>
+</div>
+<p class="about-text"><span class="en" data-field="bio">I use interactive plots to explore statistical ideas and keep notes on the tools I use along the way.</span><span class="zh" data-field="bioZh">我用交互图形探索统计学问题，也在这里记录常用的编程方法。</span></p>
+<div class="contact">
+<div class="email">
+<a data-email href="mailto:cjc333@sjtu.edu.cn"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="4.5" width="19" height="15" rx="2.5"/><path d="m3.5 6 8.5 7L20.5 6"/></svg><span data-field="email">cjc333@sjtu.edu.cn</span></a>
+<button type="button" data-copy aria-label="Copy email address"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="8" y="8" width="12" height="13" rx="2"/><path d="M15.7 5V4a1.5 1.5 0 0 0-1.5-1.5H5A1.5 1.5 0 0 0 3.5 4v10A1.5 1.5 0 0 0 5 15.5h.5"/></svg><span id="feedback" role="status"></span></button>
+</div>
+<a data-github href="https://github.com/cjc03" target="_blank" rel="noopener noreferrer">
+<svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .7a11.6 11.6 0 0 0-3.67 22.6c.58.11.79-.25.79-.56v-2.17c-3.22.69-3.9-1.37-3.9-1.37-.53-1.34-1.29-1.7-1.29-1.7-1.05-.72.08-.7.08-.7 1.17.08 1.78 1.2 1.78 1.2 1.04 1.78 2.72 1.26 3.38.96.1-.75.4-1.26.74-1.55-2.57-.3-5.28-1.29-5.28-5.74 0-1.27.45-2.3 1.2-3.12-.12-.29-.52-1.48.11-3.08 0 0 .98-.31 3.2 1.19a11.05 11.05 0 0 1 5.82 0c2.22-1.5 3.19-1.19 3.19-1.19.64 1.6.24 2.79.12 3.08.75.82 1.2 1.85 1.2 3.12 0 4.46-2.72 5.44-5.31 5.73.42.36.8 1.07.8 2.16v3.18c0 .31.21.68.8.56A11.6 11.6 0 0 0 12 .7Z"/></svg>
+<span data-field="github">cjc03</span></a>
+</div></div>
+<figure class="landscape" aria-hidden="true"><canvas id="mountains" width="1440" height="900"></canvas></figure>
+</section>
+<section id="notes" class="notes" aria-labelledby="notes-title">
+<div class="note-head">
+<h2 id="notes-title"><span class="en">Notes</span><span class="zh">笔记</span></h2>
+<a href="https://cjc03.github.io/post/" target="_blank" rel="noopener noreferrer"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h18v4H3zm1.5 4v12h15V8m-10 4h5"/></svg><span class="en">Blog archive</span><span class="zh">博客归档</span></a>
+</div>
+<div class="entries">
+<button type="button" id="try" class="entry" aria-expanded="false" aria-controls="experiment">
+<svg class="sketch" viewBox="0 0 140 110" fill="none" aria-hidden="true">
+<path d="M15 82H125" stroke="currentColor" opacity=".42"/>
+<path d="M16 81C34 81 29 51 51 51S65 77 82 77S91 67 123 80" stroke="currentColor" opacity=".46" stroke-dasharray="3 3" stroke-width="1.5"/>
+<path d="M16 81C38 81 35 64 53 63C70 62 70 25 88 25C105 25 99 80 124 81" fill="currentColor" fill-opacity=".11" stroke="currentColor" stroke-width="2.1"/>
+<path d="M17 81Q40 81 52 74C67 66 67 46 82 46C100 46 98 81 121 81" stroke="var(--accent)" stroke-width="1.6"/>
+<g stroke="currentColor" stroke-width="1.6"><path d="M33 86v5m12-5v5m6-5v5m5-5v5m14-5v5m6-5v5m6-5v5m4-5v5m4-5v5m7-5v5m10-5v5"/></g></svg>
+<span><span class="note-label"><svg aria-hidden="true" class="icon" viewBox="0 0 24 24"><path d="M3 7h5m5 0h8M3 17h10m5 0h3"/><circle cx="10.5" cy="7" r="2.5"/><circle cx="15.5" cy="17" r="2.5"/></svg><span class="en">Interactive</span><span class="zh">交互演示</span></span>
+<span class="entry-title"><span class="en">How much smoothing?</span><span class="zh">平滑到什么程度？</span></span>
+<span class="entry-info"><span class="en">Adjust the bandwidth to see how a kernel density estimate changes.</span><span class="zh">调节带宽，观察核密度估计曲线的变化。</span></span></span></button>
+<a href="https://cjc03.github.io/post/2025/04/01/a-cheatsheet-of-git/" target="_blank" rel="noopener noreferrer" class="entry">
+<svg class="sketch" viewBox="0 0 140 110" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+<path d="M17 69H123"/>
+<path d="M40 69C51 69 48 36 64 36H83C101 36 96 69 110 69" stroke="var(--accent)" />
+<g fill="var(--soft)"><circle cx="19" cy="69" r="4"/><circle cx="40" cy="69" r="4"/><circle cx="70" cy="69" r="4"/><circle cx="109" cy="69" r="4"/><circle cx="62" cy="36" r="4" stroke="var(--accent)"/><circle cx="83" cy="36" r="4" stroke="var(--accent)"/></g></svg>
+<span><span class="note-label"><time datetime="2025-04-01"><span class="en">April 1, 2025</span><span class="zh">2025 年 4 月 1 日</span></time></span>
+<span class="entry-title"><span class="en">A Cheatsheet of Git</span><span class="zh">Git 命令速查</span></span>
+<span class="entry-info"><span class="en">A quick reference for staging files, reviewing changes and committing work.</span><span class="zh">从暂存文件、检查改动到提交，随手查阅常用命令。</span></span></span></a>
+</div>
+<article id="experiment" hidden aria-labelledby="exp-title">
+<div class="explain">
+<h3 id="exp-title"><span class="en">Same points, different curves</span><span class="zh">同一组数据，不同的曲线</span></h3>
+<p class="en">Each tick marks one simulated observation. Place a small bell curve at each tick and take their average. The result is a Gaussian kernel density estimate.</p>
+<p class="zh">横轴下方的每条短线代表一个模拟观测值。以每个观测值为中心画一条正态密度曲线，再取这些曲线的平均，就得到了高斯核密度估计。</p>
+<p class="en">The bandwidth sets the standard deviation of each bell curve. Try 0.15, then 1.20. Which peaks survive as the curves get wider?</p>
+<p class="zh">带宽就是每条正态密度曲线的标准差。把带宽从 0.15 调到 1.20，看看哪些峰还在。</p>
+<button class="action" id="close-exp" type="button"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M6 18 18 6"/></svg><span class="en">Close experiment</span><span class="zh">收起演示</span></button>
+</div>
+<figure><svg id="density" viewBox="0 0 480 230" role="img" aria-label="Kernel density estimate"></svg>
+<figcaption class="control"><label for="bw"><span class="en">Bandwidth</span><span class="zh">带宽</span></label><input id="bw" type="range" min="0.10" max="1.50" value="0.40" step="0.05"><output for="bw" id="val">0.40</output>
+<button type="button" id="reset" aria-label="Reset bandwidth"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5v6h6M4 10a8.2 8.2 0 1 1 1.7 8"/></svg></button></figcaption></figure>
+</article>
+</section>
+</main>
+<footer><span class="copyright">© <span class="en" data-field="name">Chu Jiacheng</span><span class="zh" data-field="nameZh">Chu Jiacheng</span></span>
+<a href="#about"><span class="en">Back to top</span><span class="zh">返回顶部</span></a>
+</footer>
+</div>
+<script>
+(function(){
+'use strict';
+const root=document.documentElement, $=s=>document.querySelector(s);
+const night=()=>root.dataset.theme==='night', chinese=()=>root.lang.startsWith('zh');
+const store=(key,value)=>{try{localStorage.setItem(key,value)}catch(e){}};
+function labels(){
+  const zh=chinese();
+  [['#theme','Dark mode','深色模式'],['[data-copy]','Copy email address','复制邮箱地址'],['#reset','Reset bandwidth','重置带宽'],['#density','Gaussian kernel density estimate','高斯核密度估计'],['nav','Navigation','主导航']].forEach(([sel,en,cn])=>{
+    const node=$(sel);
+    node.setAttribute('aria-label',zh?cn:en);
+    if(node.tagName==='BUTTON')node.title=zh?cn:en;
+  });
+  $('#theme').setAttribute('aria-pressed',String(night()));
+}
+$('#language').onclick=()=>{root.lang=chinese()?'en':'zh-CN';store('mv-language',root.lang);labels();if(!$('#experiment').hidden)plot()};
+$('#theme').onclick=()=>{root.dataset.theme=night()?'day':'night';store('mv-theme',root.dataset.theme);labels();draw()};
+function nav(hash=location.hash){
+  document.querySelectorAll('nav a').forEach(n=>{
+    const on=n.hash===(hash==='#notes'?'#notes':'#about');
+    n.classList.toggle('current',on);
+    if(on)n.setAttribute('aria-current','location');else n.removeAttribute('aria-current');
+  });
+}
+addEventListener('hashchange',()=>nav());
+if(location.href.startsWith('about:srcdoc')){
+  for(const a of document.querySelectorAll('a[href^="#"]')){
+    a.addEventListener('click',e=>{
+      e.preventDefault();
+      const hash=a.getAttribute('href');
+      $(hash).scrollIntoView({block:'start'});
+      nav(hash);
+    });
+  }
+}
+nav();labels();
+let timer;
+$('[data-copy]').onclick=async()=>{
+  const el=$('[data-field="email"]'),feedback=$('#feedback');
+  let success=false;
+  try{await navigator.clipboard.writeText(el.textContent.trim());success=true}catch(e){
+    const sel=getSelection(),r=document.createRange();r.selectNodeContents(el);
+    sel.removeAllRanges();sel.addRange(r);
+    try{success=document.execCommand('copy')}catch(e){}
+    if(success)sel.removeAllRanges();
+  }
+  feedback.textContent=success?(chinese()?'已复制':'Copied'):(chinese()?'邮箱已选中，请手动复制':'Selected, copy manually');
+  clearTimeout(timer);timer=setTimeout(()=>feedback.textContent='',2400);
+};
+/* A fixed illustrative sample. The vertical scale stays fixed across bandwidths. */
+const points=[-2.05,-1.63,-1.57,-1.44,-1.32,-1.21,-1.09,-.93,-.82,-.26,.46,.71,.85,.97,1.03,1.15,1.24,1.31,1.46,1.54,1.8,2.26];
+function plot(){
+  const h=Number($('#bw').value),x=u=>247+u*53,y=t=>180-t*300;
+  $('#val').textContent=h.toFixed(2);
+  let d='';
+  for(let k=0;k<=480;k++){
+    const u=k/60-4;
+    const density=points.reduce((s,v)=>s+Math.exp(-0.5*((u-v)/h)**2),0)/(points.length*h*Math.sqrt(2*Math.PI));
+    d+=(k?'L':'M')+x(u).toFixed(2)+','+y(density).toFixed(2);
+  }
+  let svg='<g font-size="14" fill="currentColor" text-anchor="end">';
+  for(let i=0;i<=5;i++){
+    const Y=y(i/10);
+    svg+='<path stroke="currentColor" opacity=".22" d="M35 '+Y+'h424"/><text x="28" y="'+(Y+4)+'">'+(i/10).toFixed(1)+'</text>';
+  }
+  svg+='</g><g fill="currentColor" font-size="14" text-anchor="middle">';
+  for(let i=-4;i<=4;i+=2)svg+='<text x="'+x(i)+'" y="217">'+i+'</text>';
+  svg+='</g><path fill="var(--link)" fill-opacity=".1" d="'+d+'L459 180H35Z"/><path stroke="var(--link)" stroke-width="2.6" fill="none" d="'+d+'"/>';
+  for(const v of points)svg+='<path d="M'+x(v)+' 185v10" stroke="var(--accent)" stroke-width="2"/>';
+  $('#density').innerHTML=svg;
+}
+function expand(open){
+  $('#experiment').hidden=!open;$('#try').setAttribute('aria-expanded',String(open));
+  if(open){plot();$('#bw').focus({preventScroll:true});$('#experiment').scrollIntoView({block:'nearest'})}
+  else $('#try').focus({preventScroll:true});
+}
+$('#try').onclick=()=>expand($('#experiment').hidden);
+$('#close-exp').onclick=()=>expand(false);
+$('#bw').oninput=plot;
+$('#reset').onclick=()=>{$('#bw').value='0.40';plot()};
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!$('#experiment').hidden)expand(false)});
+/* Layered, seeded contour lines inspired by a ridgeline plot. No remote assets. */
+function draw(){
+ const c=$('#mountains'),g=c.getContext('2d');
+ if(!g)return;
+ const dark=night(),w=640,H=400,s=c.width/w;
+ const paper=dark?'#102426':'#fcfcf9';
+ g.setTransform(s,0,0,s,0,0);g.clearRect(0,0,w,H);g.lineCap='round';g.lineJoin='round';
+ let seed=324271;
+ const rnd=()=>((seed=Math.imul(1664525,seed)+1013904223>>>0)/4294967296);
+ const tau=2*Math.PI,{exp,sin,cos,pow,abs}=Math;
+ const bell=(x,mu,sd)=>exp(-.5*((x-mu)/sd)**2);
+ const stroke=(color,a,thick)=>{g.strokeStyle=color;g.globalAlpha=a;g.lineWidth=thick;g.stroke();g.globalAlpha=1};
+ function line(x,y,X,Y,color,a,t){g.beginPath();g.moveTo(x,y);g.lineTo(X,Y);stroke(color,a,t)}
+ const noise=Array.from({length:4096},rnd);
+ function f(t){
+   const i=Math.floor(t);let a=t-i;a=a*a*(3-2*a);
+   return noise[i&4095]*(1-a)+noise[(i+1)&4095]*a-.5;
+ }
+ // Warm disc and thin streaks of cloud
+ const cx=403,cy=109,rad=62;
+ const gradient=g.createLinearGradient(cx,cy-rad,cx,cy+rad);
+ gradient.addColorStop(0,dark?'#ffe8bc':'#eb8550');gradient.addColorStop(1,dark?'#dfb278':'#f5bf85');
+ g.fillStyle=gradient;g.beginPath();g.arc(cx,cy,rad,0,tau);g.fill();
+ g.save();g.clip();
+ for(let i=0;i<13500;i++){
+   g.globalAlpha=rnd()*.19;g.fillStyle=i%3?'#fff4df':'#9e501d';
+   g.fillRect(cx+(rnd()*2-1)*rad,cy+(rnd()*2-1)*rad,.3+rnd(),.32+rnd()*.5);
+ }
+ g.restore();
+ const haze=dark?'#9eb9a9':'#b3c4b8';
+ for(let j=0;j<21;j++){
+   const x=45+rnd()*490,y=90+rnd()*130;
+   if(abs(x-cx)<rad+20&&y<124)continue;
+   line(x,y,x+rnd()*62+6,y,haze,.2+rnd()*.3,.55);
+ }
+ for(let i=0;i<10;i++){
+   const y=129+i*3.9;
+   line(293+rnd()*54,y,449+rnd()*61,y,paper,.18+i*.044,1.2+rnd());
+ }
+ // Each layer tapers to the water. Nearer curves are printed in darker ink.
+ const rows=[
+  {base:269,shade:['#e6efea','#345559'],ink:['#749e97','#6b8c8a'],n:47,amount:.50,a:5,
+   hills:[[97,26,30],[188,60,31],[231,92,21],[288,123,30],[331,73,17],[374,68,23],[470,108,43],[540,38,23]]},
+  {base:281,shade:['#dcebe4','#25464a'],ink:['#4e8d87','#6b9a98'],n:49,amount:.60,a:4.3,
+   hills:[[108,43,25],[174,64,27],[225,42,28],[281,45,26],[333,73,33],[393,55,23],[443,102,27],[490,108,21],[528,79,26],[591,33,19]]},
+  {base:292,shade:['#c1dcd0','#1b3a40'],ink:['#2e7971','#60968e'],n:63,amount:.76,a:3.1,
+   hills:[[61,28,24],[115,55,26],[161,102,34],[204,72,22],[242,63,21],[286,38,25],[338,23,36],[458,17,29],[552,60,39]]},
+  {base:302,shade:['#a0c9bd','#183438'],ink:['#18685f','#70b3a6'],n:58,amount:.85,a:2.6,
+   hills:[[97,19,25],[138,17,26],[248,12,35],[367,46,37],[428,74,32],[477,58,28],[526,88,30],[574,54,16],[615,24,25]]},
+  {base:312,shade:['#71afa3','#132c31'],ink:['#135952','#77b1a7'],n:53,amount:.94,a:1.7,
+   hills:[[48,10,19],[119,45,47],[169,34,21],[208,65,24],[256,70,27],[295,33,26],[350,22,25],[405,7,23]]}
+ ];
+ rows.forEach((row,k)=>{
+   const {base,shade,ink,n,amount,a,hills}=row;
+   const m=dark?1:0,dir=k%2?1:-1;
+   function profile(x,t){
+     let h=0;
+     for(const [mu,A,sd] of hills){
+       const shift=dir*t*(44+27*sin(mu/23+k));
+       h+=A*bell(x,mu+shift,sd*(1+t*.28));
+     }
+     const v=x+dir*45*t+808*k;
+     const irregularity=(f(v/16)*3.7+f(v/7)*1.9+f(v/3)*.89+f(v/1.2)*.44+f(v/.61)*.16)*a;
+     const ripple=3.6*sin(x/46+6*t+k)*sin(Math.PI*t)*Math.min(1,h/28);
+     const taper=Math.min(1,h/40);
+     return base-(h+irregularity*taper)*pow(1-t,1.47)+ripple;
+   }
+   function trace(t){
+     g.beginPath();g.moveTo(0,profile(0,t));
+     for(let x=1;x<=w;x+=1)g.lineTo(x,profile(x,t));
+   }
+   trace(0);g.lineTo(w,H);g.lineTo(0,H);g.closePath();g.fillStyle=paper;g.fill();
+   const color=g.createLinearGradient(0,base-130,0,base+1);
+   color.addColorStop(0,shade[m]);color.addColorStop(.66,shade[m]);color.addColorStop(1,paper);g.fillStyle=color;g.fill();
+   g.save();
+   if(k===4){
+     const shore=g.createLinearGradient(0,0,w,0);
+     shore.addColorStop(0,ink[m]+'00');shore.addColorStop(.23,ink[m]);shore.addColorStop(.42,ink[m]);
+     shore.addColorStop(.59,ink[m]+'a0');shore.addColorStop(.73,ink[m]+'00');shore.addColorStop(1,ink[m]+'00');
+     ink[m]=shore;
+   }
+   for(let i=0;i<n;i++){
+     let t=i/n;
+     trace(t);
+     stroke(ink[m],amount*(1-t**2)*(.75+.25*rnd()),i===0?1.35:.60+.47*rnd());
+   }
+   g.restore();
+   for(let i=0;i<400;i++){
+     let x=rnd()*w;
+     const y=profile(x,0);
+     if(y>base-18)continue;
+     line(x,y,x+dir*rnd()*5,y+rnd()*5+1,ink[m],.34,.5);
+   }
+ });
+ // Ripples mirror the sunlight.
+ for(let i=0;i<410;i++){
+   const x=52+rnd()*545,depth=rnd()**1.7;
+   const lim=70*bell(x,330,119);
+   const y=312+depth*lim;
+   const reflection=abs(x-cx)<(7+depth*34)*(rnd()+.5);
+   const color=reflection?(dark?'#ffd491':'#e59250'):(dark?'#89bfb3':'#397970');
+   const len=(5+35*rnd())*(.47+depth);
+   line(x-len/2,y,x+len/2,y+(rnd()-.5)*.5,color,(1-depth*.86)*(.19+rnd()*.44),.48+rnd()*.79);
+ }
+ function bird(x,y,k){
+   g.save();g.translate(x,y);g.scale(k,k);
+   g.beginPath();g.moveTo(-7,-2);g.quadraticCurveTo(-2,-2,0,2);g.quadraticCurveTo(2,-3,8,-4);
+   stroke(dark?'#b6d6ce':'#224f50',.92,1.43);g.restore()
+ }
+ bird(212,86,1.06);bird(237,74,.76);bird(250,96,.58);bird(174,107,.6);
+ const mask=g.createLinearGradient(0,0,w,0);
+ mask.addColorStop(0,paper);mask.addColorStop(.11,paper+'7a');mask.addColorStop(.27,paper+'00');mask.addColorStop(.75,paper+'00');mask.addColorStop(.91,paper+'65');mask.addColorStop(1,paper);
+ g.fillStyle=mask;g.fillRect(0,0,w,H);
+}
+draw();
+})();
+</script>
+</body>
+</html>
